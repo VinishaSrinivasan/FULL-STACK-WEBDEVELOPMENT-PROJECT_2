@@ -1,0 +1,134 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+width:700px;
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.card{
+background:#f4f6ff;
+padding:20px;
+border-radius:12px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.primary-btn{
+width:100%;
+padding:12px;
+background:#667eea;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+}
+
+.primary-btn:hover{
+background:#4f5bd5;
+}
+
+/* ---------- LIST ---------- */
+
+.student-list{
+list-style:none;
+margin-top:15px;
+}
+
+/* ---------- ROW ---------- */
+
+.student-list li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px 20px;
+margin-bottom:12px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.08);
+transition:.3s;
+}
+
+.student-list li:hover{
+transform:translateY(-2px);
+}
+
+/* ---------- INFO ---------- */
+
+.student-info{
+display:flex;
+flex-direction:column;
+}
+
+/* ---------- BUTTON BASE ---------- */
+
+.btn{
+border:none;
+padding:8px 14px;
+border-radius:8px;
+cursor:pointer;
+font-weight:500;
+transition:.25s;
+margin-left:6px;
+}
+
+/* EDIT BUTTON */
+
+.edit-btn{
+background:#28a745;
+color:white;
+}
+
+.edit-btn:hover{
+background:#1e7e34;
+transform:scale(1.05);
+}
+
+/* DELETE BUTTON */
+
+.delete-btn{
+background:#dc3545;
+color:white;
+}
+
+.delete-btn:hover{
+background:#b02a37;
+transform:scale(1.05);
+}
+
+.actions{
+display:flex;
+align-items:center;
+}
+
+#msg{
+margin-top:10px;
+font-weight:500;
+}
